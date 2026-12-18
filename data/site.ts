@@ -10,7 +10,7 @@ export const site = {
     "The Backpacker plans friendly group trips, backpacking escapes and treks across Rajasthan, Himachal, Uttarakhand, Kashmir and beyond. Book your spot on WhatsApp.",
   phone: "+91 6350385580",
   /** Digits only, with country code, no + sign. Used for wa.me links. */
-  whatsapp: "916350385580",
+  whatsapp: "918302387749",
   email: "contactthebackpacker@gmail.com",
   instagram: "https://instagram.com/thebackpacker_in",
   instagramHandle: "@thebackpacker_in",
