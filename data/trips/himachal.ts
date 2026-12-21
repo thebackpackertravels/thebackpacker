@@ -538,7 +538,7 @@ export const himachalTrips: Trip[] = [
     state: "himachal-pradesh",
     destination: "Chitkul, Sangla, Kalpa",
     categories: ["adventure", "group", "backpacking"],
-    price: 6499,
+    price: 10499,
     priceNote: "Starting from (ex-Shimla, quad sharing) + 5% GST",
     durationLabel: "3N/4D",
     days: 4,
